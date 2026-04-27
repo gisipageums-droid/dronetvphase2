@@ -1,88 +1,96 @@
 "use client";
 import { motion } from 'framer-motion';
+import { Sprout, Map, Building2, Zap, ArrowRight, ShieldCheck, Camera, Activity } from 'lucide-react';
 
 const cases = [
   {
     title: "Agriculture",
-    sector: "Crop Health Mapping",
-    description: "Multispectral analysis to detect pest infestation and optimize irrigation.",
-    color: "from-green-500/20",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-      </svg>
-    )
+    sector: "Precision Farming",
+    description: "Multispectral analysis to detect pest infestation and optimize irrigation with centimeter-level precision.",
+    color: "from-green-500/10",
+    icon: Sprout
   },
   {
     title: "Surveying",
-    sector: "Land Measurement",
-    description: "Centimeter-level accuracy for land titles and construction planning.",
-    color: "from-blue-500/20",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A2 2 0 013 15.487V6.513a2 2 0 011.553-1.943L9 2l5.447 2.724A2 2 0 0115 6.513v8.974a2 2 0 01-1.553 1.943L9 20z" />
-      </svg>
-    )
+    sector: "Land Intelligence",
+    description: "High-resolution terrain mapping and 3D modeling for infrastructure and urban development projects.",
+    color: "from-blue-500/10",
+    icon: Map
   },
   {
     title: "Real Estate",
-    sector: "Site Visualization",
-    description: "Hyper-realistic 3D walkthroughs and site context mapping for developers.",
-    color: "from-purple-500/20",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-      </svg>
-    )
+    sector: "Digital Twins",
+    description: "Hyper-realistic 3D walkthroughs and site context mapping for commercial property developers.",
+    color: "from-purple-500/10",
+    icon: Building2
   },
   {
     title: "Infrastructure",
-    sector: "Bridge & Power Inspection",
-    description: "Safe, remote inspection of critical assets using thermal and high-res imaging.",
-    color: "from-orange-500/20",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-      </svg>
-    )
+    sector: "Asset Integrity",
+    description: "Safe, remote inspection of bridges, power lines, and turbines using advanced thermal imaging.",
+    color: "from-orange-500/10",
+    icon: Zap
   }
 ];
 
 export default function UseCases() {
   return (
-    <section className="py-24 px-8 bg-black/30">
-      <div className="max-w-7xl mx-auto">
-        <div className="mb-16">
-          <h2 className="text-4xl font-bold mb-4">Intelligence Across Sectors</h2>
-          <p className="text-white/50">Specialized solutions for every industry requirement.</p>
+    <section className="py-32 px-4 md:px-8 relative overflow-hidden">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.03),transparent_70%)] pointer-events-none" />
+      
+      <div className="max-w-7xl mx-auto relative z-10">
+        <div className="flex flex-col md:flex-row items-end justify-between gap-8 mb-20">
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-3 mb-6">
+               <div className="w-12 h-1 bg-accent rounded-full" />
+               <span className="text-[10px] font-black uppercase tracking-[0.3em] text-white/40">Industry Applications</span>
+            </div>
+            <h2 className="text-5xl md:text-7xl font-bold tracking-tighter">Intelligence <span className="text-accent italic">Across Sectors</span></h2>
+          </div>
+          <p className="text-white/40 text-lg font-medium max-w-sm text-right hidden md:block">Specialized AI-drone solutions tailored for every industry requirement.</p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {cases.map((item, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ y: -10 }}
-              className={`p-8 rounded-3xl glass border-white/5 border bg-gradient-to-br ${item.color} to-transparent group cursor-pointer`}
+              transition={{ delay: index * 0.1, duration: 0.8 }}
+              className={`p-10 rounded-[3rem] glass border-white/5 border bg-gradient-to-br ${item.color} to-transparent group cursor-pointer relative overflow-hidden flex flex-col h-full`}
             >
-              <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform">
-                {item.icon}
+              <div className="absolute top-0 right-0 w-32 h-32 bg-accent/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity" />
+              
+              <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 text-white/40 group-hover:bg-accent group-hover:text-black group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-2xl">
+                <item.icon className="w-8 h-8" strokeWidth={1.5} />
               </div>
-              <p className="text-accent font-bold text-xs tracking-widest uppercase mb-2">{item.sector}</p>
-              <h3 className="text-2xl font-bold mb-4 group-hover:text-accent transition-colors">{item.title}</h3>
-              <p className="text-white/60 text-sm leading-relaxed">
+              
+              <p className="text-accent font-black text-[9px] tracking-[0.3em] uppercase mb-3 opacity-60">{item.sector}</p>
+              <h3 className="text-3xl font-bold mb-4 group-hover:text-white transition-colors tracking-tight">{item.title}</h3>
+              <p className="text-white/40 text-sm leading-relaxed mb-10 flex-grow font-medium">
                 {item.description}
               </p>
-              <div className="mt-8 flex items-center gap-2 text-accent text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity">
-                Explore Solution
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+              
+              <div className="mt-auto flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-accent opacity-40 group-hover:opacity-100 transition-all">
+                Explore Solution <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </motion.div>
           ))}
+        </div>
+
+        {/* Feature Strip */}
+        <div className="mt-20 flex flex-wrap justify-center gap-12 py-12 border-y border-white/5">
+           {[
+             { icon: ShieldCheck, label: "DGCA Compliant" },
+             { icon: Camera, label: "8K Cinematic" },
+             { icon: Activity, label: "AI Integrated" },
+             { icon: Zap, label: "Live Streaming" }
+           ].map((feature, i) => (
+             <div key={i} className="flex items-center gap-3">
+                <feature.icon className="w-5 h-5 text-accent" strokeWidth={1.5} />
+                <span className="text-[11px] font-black uppercase tracking-widest text-white/40">{feature.label}</span>
+             </div>
+           ))}
         </div>
       </div>
     </section>
