@@ -10,7 +10,7 @@ export default function Community() {
       
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold mb-4">India's Largest Drone Ecosystem</h2>
+          <h2 className="text-3xl font-bold mb-4">India's Largest Drone Ecosystem</h2>
           <p className="text-white/50">Connecting experts, startups, and government bodies.</p>
         </div>
 

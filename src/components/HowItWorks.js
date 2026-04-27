@@ -197,7 +197,7 @@ export default function HowItWorks() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-4xl md:text-6xl font-bold mb-6"
+            className="text-3xl md:text-5xl font-bold mb-6"
           >
             How <span className="text-accent text-glow">DroneTV</span> Works
           </motion.h2>
@@ -206,7 +206,7 @@ export default function HowItWorks() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-white/50 max-w-2xl mx-auto text-lg"
+            className="text-white/50 max-w-2xl mx-auto text-base"
           >
             A seamless three-step process turning raw aerial perspectives into 
             powerful business intelligence.
@@ -245,7 +245,7 @@ export default function HowItWorks() {
                   <p className="text-accent text-xs font-bold tracking-widest uppercase mb-2">
                     {step.subtitle}
                   </p>
-                  <h3 className="text-2xl font-bold mb-4 group-hover:text-accent transition-colors">
+                  <h3 className="text-xl font-bold mb-4 group-hover:text-accent transition-colors">
                     {step.title}
                   </h3>
                   <p className="text-white/60 leading-relaxed text-sm">

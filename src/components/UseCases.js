@@ -53,7 +53,7 @@ export default function UseCases() {
     <section className="py-24 px-8 bg-black/30">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
-          <h2 className="text-4xl font-bold mb-4">Intelligence Across Sectors</h2>
+          <h2 className="text-3xl font-bold mb-4">Intelligence Across Sectors</h2>
           <p className="text-white/50">Specialized solutions for every industry requirement.</p>
         </div>
 
@@ -71,7 +71,7 @@ export default function UseCases() {
                 {item.icon}
               </div>
               <p className="text-accent font-bold text-xs tracking-widest uppercase mb-2">{item.sector}</p>
-              <h3 className="text-2xl font-bold mb-4 group-hover:text-accent transition-colors">{item.title}</h3>
+              <h3 className="text-xl font-bold mb-4 group-hover:text-accent transition-colors">{item.title}</h3>
               <p className="text-white/60 text-sm leading-relaxed">
                 {item.description}
               </p>

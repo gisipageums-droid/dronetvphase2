@@ -14,12 +14,12 @@ export default function Hero() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+          <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6">
             Powering India’s <br />
             <span className="text-accent text-glow">Drone Intelligence</span> <br />
             with AI & GIS
           </h1>
-          <p className="text-lg text-white/70 max-w-xl mb-10 leading-relaxed">
+          <p className="text-base text-white/70 max-w-xl mb-10 leading-relaxed">
             From aerial data to real-world decisions — explore drones, mapping, 
             and intelligent insights in one platform.
           </p>

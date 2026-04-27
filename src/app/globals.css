@@ -1,10 +1,14 @@
 @import "tailwindcss";
 
+html {
+  font-size: 15px;
+}
+
 :root {
   --background: #05070A;
   --foreground: #EAEAEA;
-  --accent: #FFD400;
-  --accent-glow: rgba(255, 212, 0, 0.3);
+  --accent: #fbc819;
+  --accent-glow: rgba(251, 200, 25, 0.3);
   --card-bg: rgba(11, 15, 26, 0.6);
   --card-border: rgba(255, 255, 255, 0.1);
 }
@@ -41,8 +45,8 @@ body {
 
   .grid-background {
     background-image: 
-      linear-gradient(rgba(255, 212, 0, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 212, 0, 0.05) 1px, transparent 1px);
+      linear-gradient(rgba(251, 200, 25, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(251, 200, 25, 0.05) 1px, transparent 1px);
     background-size: 50px 50px;
   }
 }
