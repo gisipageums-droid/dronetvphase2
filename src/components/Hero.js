@@ -8,7 +8,7 @@ export default function Hero() {
       {/* Background Glow */}
       <div className="absolute top-1/4 -left-20 w-96 h-96 bg-accent/10 rounded-full blur-[120px]" />
       
-      <div className="lg:w-1/2 z-10">
+      <div className="lg:w-1/2 z-10 pl-24">
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
@@ -34,7 +34,7 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      <div className="lg:w-1/2 mt-16 lg:mt-0 relative">
+      <div className="lg:w-1/2 mt-16 lg:mt-0 relative lg:-ml-24">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -42,13 +42,14 @@ export default function Hero() {
           className="relative z-10"
         >
           {/* Main Visual */}
-          <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+          <div className="relative w-full mt-8 rounded-3xl overflow-hidden border border-white/10 shadow-2xl" style={{ aspectRatio: '4/3' }}>
             <Image 
               src="/images/hero-drone.png" 
               alt="Drone Intelligence" 
-              width={800} 
-              height={600} 
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
+              priority
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
           </div>
